@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;500;600;700&display=swap');
+
+html,
+body {
+  overflow-x: hidden; /* hanya nonaktifkan scroll horizontal */
+  overflow-y: auto;
+  min-height: 100%;
+  font-family: 'Baloo Bhaijaan 2', cursive; /* font diganti */
+}
+
+.chart-container {
+  max-width: 100%;
+  margin: auto;
+  padding: 20px;
+}
+
+.z-50 {
+  z-index: 50 !important;
+}
